@@ -1,0 +1,20 @@
+import random
+
+names = ["Alice", "Bob", "Charlie", "David", "Eve"]
+chosen_name = random.choice(names)
+
+print(f"The chosen name is: {chosen_name}")
+
+numbers = [1, 2, 3, 4, 5]
+random.shuffle(numbers)
+print(f"Shuffled numbers: {numbers}")
+
+result = random.randint(1, 100)
+print(f"Random number between 1 and 100: {result}")
+
+colors = ["red", "blue", "green", "yellow", "purple"]
+color_combination = random.sample(colors, k=3)
+print(f"Random color combination: {color_combination}")
+
+coin_flip = random.choice(["Heads", "Tails"])
+print(f"The result of the coin flip is: {coin_flip}")
